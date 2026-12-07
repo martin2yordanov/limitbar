@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><body>sending…<script>
+(async()=>{const names=['1-overview.png','2-resets.png','3-settings.png'];const out=[];
+for(const n of names){const b=await (await fetch('shots/'+n)).arrayBuffer();out.push({n,b});}
+const t=window.opener||window.parent;t.postMessage({limitbarShots:out},'https://appstoreconnect.apple.com');document.body.textContent='sent';})();
+</script>
