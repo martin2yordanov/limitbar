@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LimitBar – Privacy Policy</title><style>body{font:17px/1.6 system-ui,-apple-system,"Helvetica Neue",sans-serif;max-width:720px;margin:48px auto;padding:0 24px;color:#1d1d1f}h1{font-size:34px;letter-spacing:-.5px;margin:.2em 0}h2{font-size:21px;margin-top:1.8em}a{color:#c4572f}img{width:88px}footer{margin-top:3em;color:#86868b;font-size:14px}@media(prefers-color-scheme:dark){body{background:#161618;color:#f5f5f7}}</style></head><body>
-<h1>LimitBar Privacy Policy</h1><p><em>Last updated: 24 December 2026</em></p>
+<h1>LimitBar Privacy Policy</h1><p><em>Last updated: 26 December 2026</em></p>
 <p>LimitBar is a Mac menu bar app that shows how much of your Claude, ChatGPT and Perplexity usage limits you have left. It is built to collect nothing about you.</p>
 <h2>What LimitBar does not do</h2>
 <ul><li>It does not collect, sell or share personal data.</li><li>It has no analytics, tracking, advertising or crash-reporting SDKs.</li><li>It does not run its own servers. The developer never receives your data.</li></ul>
@@ -8,8 +8,9 @@
 <p>LimitBar never sees or stores your password. You can sign out of any service at any time in Settings → Accounts. That deletes the service’s stored session in LimitBar, together with any session of a sign-in provider you used for it (Google, Apple, Microsoft) inside LimitBar. Your browsers are not affected.</p>
 <h2>The version downloaded from makavelistudio.com</h2>
 <p>This version is not sandboxed. If you use Claude Code or the Codex command line tool on the same Mac, it can also read the sign-in those tools already keep there (Claude Code's item in the macOS keychain and Codex's <code>auth.json</code> file) to ask Anthropic or OpenAI for your usage figures. It only reads them: it never changes, copies or sends them anywhere else. The Mac App Store version cannot read them.</p>
+<p>The downloaded version also checks for a newer version of LimitBar at most once a day, by reading a small public file (<code>version.json</code>) from LimitBar's website on GitHub Pages. Nothing about you or your usage is sent; GitHub, which hosts the site, sees the request like any web page visit. The Mac App Store version gets its updates from the App Store and makes no such request.</p>
 <h2>Data stored on your Mac</h2>
-<p>LimitBar saves your preferences (language, appearance, refresh interval, which limits to show) in the app's local settings. Usage figures are kept in memory only and are not written to disk or sent anywhere else.</p>
+<p>LimitBar saves your preferences (language, appearance, refresh interval, which limits to show, notification choices) in the app's local settings, together with which usage notifications it has already shown, so each one is shown once. Notifications are made on your Mac by macOS; nothing is sent to send them. Usage figures are kept in memory only and are not written to disk or sent anywhere else.</p>
 <h2>Children</h2><p>LimitBar is not directed at children and does not knowingly collect any information from anyone.</p>
 <h2>Changes</h2><p>If this policy changes, the updated version will be posted on this page with a new date.</p>
 <h2>Contact</h2><p>Questions? Visit the <a href="support.html">LimitBar support page</a>.</p>
