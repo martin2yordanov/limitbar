@@ -1,8 +1,37 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LimitBar – AI usage limits in your menu bar</title><style>body{font:17px/1.6 system-ui,-apple-system,"Helvetica Neue",sans-serif;max-width:720px;margin:48px auto;padding:0 24px;color:#1d1d1f}h1{font-size:34px;letter-spacing:-.5px;margin:.2em 0}h2{font-size:21px;margin-top:1.8em}a{color:#c4572f}img{width:88px}footer{margin-top:3em;color:#86868b;font-size:14px}@media(prefers-color-scheme:dark){body{background:#161618;color:#f5f5f7}}</style></head><body>
-<img src="icon.png" alt="LimitBar icon">
-<h1>LimitBar</h1>
-<p>See how much of your Claude, ChatGPT and Perplexity usage limits is left, right in the Mac menu bar, and when each limit resets.</p>
-<ul><li>Sign in once per service inside the app; LimitBar never sees your password.</li><li>No account, no analytics, no servers of ours: your data goes only to the services you signed in to.</li><li>Choose which limits show in the menu bar.</li></ul>
-<p><a href="https://makavelistudio.com/download/LimitBar.dmg"><strong>Download LimitBar for Mac</strong></a><br>Free. For Macs with Apple silicon, macOS 14 or later. Signed and notarized by Apple.</p>
-<p><a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a></p>
-<footer>LimitBar is an independent app, not affiliated with or endorsed by Anthropic, OpenAI or Perplexity AI. Claude, ChatGPT and Perplexity are trademarks of their respective owners. · © 2026 Martin Yordanov</footer></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LimitBar – AI usage limits in your menu bar</title>
+<meta name="description" content="See how much of your Claude, ChatGPT and Perplexity limits is left, right in the Mac menu bar, and when each one resets.">
+<link rel="canonical" href="https://martin2yordanov.github.io/limitbar/">
+<meta name="theme-color" content="#3A1710">
+<meta property="og:title" content="LimitBar: don’t run dry mid-thought">
+<meta property="og:description" content="See how much of your Claude, ChatGPT and Perplexity limits is left, right in the Mac menu bar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://martin2yordanov.github.io/limitbar/">
+<meta property="og:image" content="https://martin2yordanov.github.io/limitbar/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon-64.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preload" href="figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+<main>
+<section class="hero">
+<canvas aria-hidden="true"></canvas>
+<div class="mb"><img src="icon-64.png" alt=""><b>LimitBar</b><span class="vals" aria-hidden="true"></span><span id="clock" aria-hidden="true"></span></div>
+<div class="say"><h1>Don’t run dry mid-thought</h1><p>LimitBar shows how much of each AI limit is left, in your Mac’s menu bar.</p><p class="try">Tap a glass to ask</p></div>
+<div id="gs"><button type="button" class="g" id="g0"></button><div class="cap" id="c0"><b>Claude</b><span></span></div><button type="button" class="g" id="g1"></button><div class="cap" id="c1"><b>ChatGPT</b><span></span></div><button type="button" class="g" id="g2"></button><div class="cap" id="c2"><b>Perplexity</b><span></span></div></div>
+<div class="foot"><a class="go" href="https://makavelistudio.com/download/LimitBar.dmg">Download for Mac</a><span class="soon">Free. Apple silicon, macOS 14 or later.</span></div>
+</section>
+<section class="more" id="more"><div><div><h2>Every limit, and the minute it comes back</h2><ul>
+<li><b>Always in sight</b>Pick which limits stay in the menu bar. The rest are one click away.</li>
+<li><b>Session, weekly and monthly</b>Each has its own countdown to the reset.</li>
+<li><b>Your data stays yours</b>You sign in inside the app, which never sees your password. No account with us, no analytics: your data goes only to the services you signed in to.</li></ul><a class="go" href="https://makavelistudio.com/download/LimitBar.dmg">Download for Mac</a><p class="soon">Signed and notarized by Apple.</p></div><img class="panel" src="panel.webp" width="780" height="1086" loading="lazy" alt="The LimitBar panel with Claude, ChatGPT and Perplexity limits"></div></section></main><footer><div><nav><a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a></nav><p>LimitBar is an independent app, not affiliated with or endorsed by Anthropic, OpenAI or Perplexity AI. Claude, ChatGPT and Perplexity are trademarks of their respective owners. The numbers in the scene are examples.</p><p>© 2026 Martin Yordanov</p></div></footer>
+
+<script src="landing.js"></script>
+</body>
+</html>
